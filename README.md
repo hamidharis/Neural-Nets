@@ -1,0 +1,1 @@
+Firstly understood backpropogation through implementation and then created a neural net with random parameters and then through a training loop applied backpropgation to predict the desired outputs from the neural net
